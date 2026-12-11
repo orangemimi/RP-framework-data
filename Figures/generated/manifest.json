@@ -1,0 +1,39 @@
+{
+  "manuscript": "paper4_manuscript20261210-sendback-5300.docx",
+  "entry_point": "Figures/generate_figures.py",
+  "dependencies": {
+    "numpy": "2.5.3",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.9",
+    "scipy": "1.18.1",
+    "astropy": "8.0.3",
+    "gstools": "1.7.0",
+    "openpyxl": "3.1.5"
+  },
+  "source_sha256": {
+    "Figures/generate_figures.py": "96b12e97807248c9d74c75c9ef35426307d88fa28433bba113a31f89c6a145e8",
+    "consistency.py": "43bc4149290c47c4edec857c7c98a4597b9a0648b8af5d7a87bcd7f9b5ad607e"
+  },
+  "figure07": {
+    "ensemble_seed": 20261211,
+    "original_seed": 42,
+    "positions": 200,
+    "repetitions": 1000,
+    "bounds": "position-wise min\u2013max; original excluded",
+    "data_type": "illustrative synthetic sequences"
+  },
+  "exports": [
+    "figure02_runoff_comparison",
+    "figure07_sequence_consistency_range",
+    "figure09_initial_synthetic_dataset",
+    "figure10_synthetic_outputs",
+    "figureS1_binning_comparison"
+  ],
+  "inputs_sha256": {
+    "Figures/case-comparison.xlsx": "0bc832e0ec3ea279addcc7c3ea86d69a4f0cac26e5ab57f7f5fa2b8cfdd00dc3",
+    "Figures/sequence-discrete-initial/pred_nonoisy_initial.csv": "544ded2e2f345edb11144b4208afab821eab5f873ff9b2cb3b2f8bf70a1557c4",
+    "Figures/sequence-continuous-initial/pred_nonoisy_initial.csv": "197f609f49630cc4081674dba7584848d4aa0ec0a1218e9dcbe32c0bc9a4c59a",
+    "table2&3/3_Field/Discrete/no-noisy/initial-out/pred_nonoisy_initial.csv": "59c9b39d37b51983ed2784bdbc7f65221437ba6f0f89b4122ebc73f72365d0a6",
+    "table2&3/3_Field/Continuous/no-noisy/initial-out/pred_nonoisy_initial.csv": "56bf83d7ba7b189c519c4dc516787518d2263f1a9b464c92087aa75c6130d164"
+  }
+}

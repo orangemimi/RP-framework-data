@@ -3,5 +3,8 @@
 *.nc filter=lfs diff=lfs merge=lfs -text
 *.zip filter=lfs diff=lfs merge=lfs -text
 *.csv filter=lfs diff=lfs merge=lfs -text
+# Small derived plot/evaluation tables are ordinary text, not experimental inputs.
+Figures/generated/*.csv -filter diff merge=text text
+case2/evaluation-out/*.csv -filter diff merge=text text
 case1/inputs/Grid[[:space:]]feature[[:space:]]statistics.csv filter=lfs diff=lfs merge=lfs -text
 Figures/CREST_Example_wjb_NSE/Data/ens_gefs_bjp.nc filter=lfs diff=lfs merge=lfs -text

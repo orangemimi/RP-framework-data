@@ -1,0 +1,11 @@
+# Python 3.12. Dependencies for saved-data evaluation and automatic figures only.
+numpy>=2.0,<3
+pandas>=2.2,<3
+matplotlib>=3.9,<4
+scipy>=1.13,<2
+astropy>=6,<9
+gstools>=1.6,<2
+openpyxl>=3.1,<4
+nbformat>=5.10,<6
+nbclient>=0.10,<1
+ipykernel>=6,<8
