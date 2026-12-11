@@ -119,8 +119,8 @@ def figure10():
     paths = [
         "Figures/sequence-discrete-initial/pred_nonoisy_initial.csv",
         "Figures/sequence-continuous-initial/pred_nonoisy_initial.csv",
-        "table2&3/3_Field/Discrete/no-noisy/initial-out/pred_nonoisy_initial.csv",
-        "table2&3/3_Field/Continuous/no-noisy/initial-out/pred_nonoisy_initial.csv",
+        "simulation_experiments/3_Field/Discrete/no-noisy/initial-out/pred_nonoisy_initial.csv",
+        "simulation_experiments/3_Field/Continuous/no-noisy/initial-out/pred_nonoisy_initial.csv",
     ]
     discrete_sequence, continuous_sequence, discrete_field, continuous_field = [
         pd.read_csv(data_path(path))["Out0"].to_numpy() for path in paths]
@@ -199,8 +199,8 @@ FIGURES = {"2": figure02, "7": figure07, "9": figure09, "10": figure10, "S1": fi
 INPUTS = ["Figures/case-comparison.xlsx",
           "Figures/sequence-discrete-initial/pred_nonoisy_initial.csv",
           "Figures/sequence-continuous-initial/pred_nonoisy_initial.csv",
-          "table2&3/3_Field/Discrete/no-noisy/initial-out/pred_nonoisy_initial.csv",
-          "table2&3/3_Field/Continuous/no-noisy/initial-out/pred_nonoisy_initial.csv"]
+          "simulation_experiments/3_Field/Discrete/no-noisy/initial-out/pred_nonoisy_initial.csv",
+          "simulation_experiments/3_Field/Continuous/no-noisy/initial-out/pred_nonoisy_initial.csv"]
 
 
 def main(argv=None):
